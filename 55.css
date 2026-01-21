@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    background: #000;
+    color: #fff;
+  }
+  
+  .faq {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 20px;
+  }
+  
+  .faq-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .faq-header h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+  
+  .faq-header p {
+    font-size: 18px;
+    opacity: 0.9;
+  }
+  
+  .faq-header a {
+    color: #fff;
+    text-decoration: underline;
+    font-size: 14px;
+  }
+  
+  /* Accordion */
+  details {
+    border-bottom: 1px solid #333;
+    padding: 20px 0;
+  }
+  
+  summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    padding-right: 30px;
+  }
+  
+  /* Remove default arrow */
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  
+  /* Custom arrow */
+  summary::after {
+    content: "⌄";
+    position: absolute;
+    right: 0;
+    font-size: 22px;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Rotate arrow when open */
+  details[open] summary::after {
+    transform: rotate(180deg);
+  }
+  
+  details p {
+    margin-top: 15px;
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
+  }

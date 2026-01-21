@@ -1,0 +1,174 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  padding: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LEFT CONTENT */
+.content {
+  max-width: 520px;
+  z-index: 3;
+}
+
+.brand {
+  font-size: 14px;
+  letter-spacing: 2px;
+  opacity: 0.75;
+  margin-bottom: 30px;
+  display: inline-block;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.pixel {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.cta {
+  padding: 14px 26px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  background: #ffffff;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta:hover {
+  background: #ff6a00;
+  color: #fff;
+}
+
+/* RIGHT VISUAL */
+.visual {
+  width: 45%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.visual img {
+  width: 360px;
+  z-index: 2;
+}
+
+/* ORANGE PIXEL BAND (MOVING + BLACK DOTS) */
+.orange-cloud {
+  position: absolute;
+  bottom: -60px;
+  width: 300%;
+  height: 300px;
+
+  background:
+    /* orange pixels */
+    radial-gradient(circle at 10% 80%, #ff6a00 16%, transparent 17%),
+    radial-gradient(circle at 25% 90%, #ff6a00 20%, transparent 21%),
+    radial-gradient(circle at 45% 85%, #ff6a00 16%, transparent 17%),
+    radial-gradient(circle at 65% 92%, #ff6a00 18%, transparent 19%),
+    radial-gradient(circle at 85% 88%, #ff6a00 14%, transparent 15%),
+
+    /* black pixel dots */
+    radial-gradient(circle at 15% 82%, #000 6%, transparent 7%),
+    radial-gradient(circle at 35% 88%, #000 5%, transparent 6%),
+    radial-gradient(circle at 55% 83%, #000 6%, transparent 7%),
+    radial-gradient(circle at 75% 90%, #000 5%, transparent 6%),
+    radial-gradient(circle at 95% 86%, #000 6%, transparent 7%);
+
+  background-repeat: repeat-x;
+  background-size: 33.33% 100%;
+
+  opacity: 0.95;
+  z-index: 1;
+
+  animation: pixelFlow 30s linear infinite;
+  will-change: background-position;
+}
+
+/* CONTINUOUS SCREEN-WIDE FLOW */
+@keyframes pixelFlow {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -33.33% 0;
+  }
+}
+
+/* GRADIENT BLEND */
+.gradient-blend {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 260px;
+  background: linear-gradient(
+    120deg,
+    rgba(255,106,0,0.25),
+    rgba(10,10,10,0.95),
+    rgba(255,106,0,0.2)
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 9s ease infinite;
+  pointer-events: none;
+  z-index: 4;
+  mask-image: linear-gradient(to bottom, transparent 0%, black 45%);
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* NEXT SECTION */
+.next-section {
+  min-height: 100vh;
+  padding: 120px 80px;
+  background: #0a0a0a;
+}
+
+.next-section h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.next-section p {
+  max-width: 600px;
+  font-size: 17px;
+  line-height: 1.8;
+  opacity: 0.8;
+}

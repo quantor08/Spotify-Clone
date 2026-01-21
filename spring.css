@@ -1,0 +1,382 @@
+* {
+    padding: 0;
+    margin: 0;
+  }
+  nav {
+    width: 100%;
+    height: 13vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-bottom: 2px black;
+  }
+  .div-image {
+    width: 350px;
+    height: 70px;
+    margin-top: -6vh;
+    margin-left: 10vh;
+    display: flex;
+  }
+  .gg {
+    margin-top: 7vh;
+    color: rgb(131, 193, 78);
+    font-family: sans-serif;
+  }
+  .div-image img {
+    width: 200px;
+    height: 100px;
+  }
+  .listed {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin-right: 10vh;
+  }
+  .relative {
+    position: relative;
+    cursor: pointer;
+  }
+  .dropdown-menu1 {
+    position: absolute;
+    width: 200px;
+    height: 50vh;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    line-height: 30px;
+    padding-left: 23px;
+    padding-top: 10px;
+    top: 53px;
+    display: none;
+  }
+  .relative:hover .dropdown-menu1 {
+    display: block;
+  }
+  .relative2 {
+    position: relative;
+    cursor: pointer;
+  }
+  .dropdown-menu2 {
+    position: absolute;
+    width: 200px;
+    height: 30vh;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    line-height: 30px;
+    padding-left: 23px;
+    padding-top: 10px;
+    top: 53px;
+    display: none;
+  }
+  .relative2:hover .dropdown-menu2 {
+    display: block;
+  }
+  .wh {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: sans-serif;
+  }
+  .relative3 {
+    position: relative;
+    cursor: pointer;
+  }
+  .dropdown-menu3 {
+    position: absolute;
+    width: 200px;
+    height: 100vh;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    line-height: 30px;
+    padding-left: 23px;
+    padding-top: 10px;
+    top: 53px;
+    display: none;
+  }
+  .relative3:hover .dropdown-menu3 {
+    display: block;
+  }
+  .release {
+    line-height: 60px;
+  }
+  .relative4 {
+    position: relative;
+    cursor: pointer;
+  }
+  .dropdown-menu4 {
+    position: absolute;
+    width: 170px;
+    height: 10vh;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    line-height: 30px;
+    padding-left: 23px;
+    padding-top: 10px;
+    top: 53px;
+    display: none;
+  }
+  .relative4:hover .dropdown-menu4 {
+    display: block;
+  }
+  .relative5 {
+    position: relative;
+    cursor: pointer;
+  }
+  .dropdown-menu5 {
+    position: absolute;
+    width: 150px;
+    height: 15vh;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    line-height: 30px;
+    padding-left: 23px;
+    padding-top: 10px;
+    top: 53px;
+    display: none;
+  }
+  .relative5:hover .dropdown-menu5 {
+    display: block;
+  }
+  .dee {
+    background-color: rgb(235, 242, 242);
+    width: 85%;
+    height: 60vh;
+    margin-top: -55.1vh;
+  }
+  .two {
+    background-color: rgb(109, 179, 63);
+    width: 15vw;
+    height: 30vh;
+    margin-left: 83.8vw;
+  }
+  .java {
+    padding-left: 60vh;
+    padding-right: 20vh;
+    font-size: 60px;
+    font-family: sans-serif;
+    /* position: absolute; */
+    margin-top: -15vh;
+  }
+  .a {
+    background-color: rgb(235, 242, 242);
+    width: 83.8vw;
+    height: 60vh;
+    /* position: relative; */
+  }
+  .button {
+    margin-left: 60vh;
+    margin-top: 9vh;
+    background-color: transparent;
+  }
+  .why {
+    width: 30vh;
+    height: 8vh;
+    font-family: sans-serif;
+    font-weight: 600;
+  }
+  .why:hover {
+    background-color: black;
+    color: white;
+  }
+  .b {
+    background-color: rgb(128, 234, 110);
+    width: 24vw;
+    height: 30vh;
+    margin-left: 128.9vh;
+    margin-top: -60vh;
+    border-top-left-radius: 90%;
+  }
+  .d {
+    background-color: rgb(255, 255, 255);
+    width: 90vh;
+    height: 70vh;
+    margin-top: -30vh;
+    border-radius: 100%;
+  }
+  .e {
+    background-color: rgb(128, 234, 110);
+    width: 50vh;
+    height: 30vh;
+    margin-left: 4vh;
+    border-top-left-radius: 100%;
+    border-top-right-radius: 100%;
+    border-bottom-left-radius: 100%;
+    margin-top: -40vh;
+  }
+  .what {
+    color: black;
+    font-family: sans-serif;
+    font-size: 40px;
+    margin-top: 20vh;
+    margin-left: 10vh;
+  }
+  .ai{
+      width: 30vh;
+      margin-left: 6vh;
+  }
+  .gen{
+      margin-top: 9vh;
+      width: 45vh;
+      height: 70vh;
+      background-color: white;
+      border: 3px solid rgb(235,242,242);
+      /* padding-left: 35px;
+      padding-right: 35px; */
+  }
+  .ga{
+      padding-left: 29px;
+      font-family: sans-serif;
+  }
+  .ag{
+      font-family: sans-serif;
+      padding-left: 35px;
+      padding-right: 35px;
+      margin-top: 4vh;
+      line-height: 35px;
+      font-size: 18px;
+      font-weight: 100;
+  }
+  .image{
+      display: flex;
+      gap: 20px;
+      margin-left: 10vh;
+  }
+  .gen:hover{
+      transform: scale(1.1);
+        box-shadow: 3px 3px 10px black;
+  }
+  .image2{
+      display: flex;
+      gap: 20px;
+      margin-left: 10vh;
+  }
+  .black{
+      margin-left: 19vh;
+      margin-top: 20vh;
+      padding: 10px;
+      width: 100vh;
+      height: 60vh;
+      background-color: rgb(25,30,30);
+  }
+  .boot{
+      display: flex;
+      justify-content: space-evenly;
+      gap: 30px;
+  }
+  .level{
+      font-size: 27px;
+      font-family: sans-serif;
+      font-weight: 500;
+      margin-top: 20vh;
+  }
+  .bot{
+      color: blue;
+  }
+  .with{
+      padding-right: 55vh;
+      margin-top: 4vh;
+  }
+  .new{
+       padding-right: 55vh;
+      margin-top: 4vh;
+  }
+  .quote{
+      padding-left: 100vh;
+      width: 10vh;
+      height: 20vh;
+      margin-top: 4vh;
+  }
+  .services{
+      margin-top: -5vh;
+      margin-left: 20vh;
+      font-size: 24px;
+      margin-right: 40vh;
+      text-align: center;
+      color: rgb(92,148,56);
+      font-weight: 500;
+      font-family: sans-serif;
+  }
+  .bakker{
+      border-radius: 100%;
+      width: 7vw;
+  }
+  .bake{
+      margin-left: 60vh;
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+      margin-right: 70vh;
+  }
+  .paul{
+      font-size: 16px;
+      font-family: sans-serif;
+      font-weight: 700;
+  }
+  .bo{
+      color: blue;
+      line-height: 27px;
+  }
+  .gh{
+      margin-top: 40vh;
+      background-color: rgb(235,242,242);
+      width: 100%;
+      height: 70vh;
+      display: flex;
+      position: absolute;
+  }
+  .three{
+      /* background-color: lawngreen; */
+      width: 45vh;
+      height: 50vh;
+      margin-top: 10vh;
+      margin-left: 10vh;
+  }
+  .ahead{
+      font-family: sans-serif;
+      font-weight: 900;
+  }
+  .offers{
+      margin-top: 5vh;
+      line-height: 30px;
+      font-size: 19px;
+      margin-right: 10vh;
+  }
+  .offer{
+      margin-top: 5vh;
+      line-height: 30px;
+      font-size: 19px;
+  }
+  .off{
+      margin-top: 5vh;
+      line-height: 30px;
+      font-size: 19px;
+      padding-right: 3vh; 
+  }
+  .fo{
+      position: relative;
+      width: 25vh;
+      height: 60vh;
+      margin-bottom: -40vw;
+      margin-left: 163vh;
+  }
+  .cookie{
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      
+  }
+  .cook{
+      width: 60px;
+  }
+  .ftr{
+      
+      height: 110vh;
+      background-color: white;
+      margin-top: 110vh;
+      padding-left: 30px;
+      padding-top: 20px;
+  }
+  .aee{
+      font-size: 25px;
+      font-weight: 600;
+      font-family: sans-serif;
+  }
