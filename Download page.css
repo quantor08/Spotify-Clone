@@ -396,3 +396,164 @@ text-block p {
   font-size: 13px;
   opacity: 0.6;
 }
+.modal-dialog {
+  max-width: 95%;
+}
+
+@media (max-width: 992px) {
+
+  .product {
+    margin-bottom: 20px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+
+  .product img {
+    height: 200px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .product img {
+    height: 180px;
+  }
+
+  .btn-cart {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .navbar {
+    padding: 15px 20px;
+    padding-right: 20px;
+  }
+
+  .text-block p,
+  .p {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .mon1 {
+    padding-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .text-overlay {
+    font-size: 28px;
+    padding-left: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: normal;
+    text-align: center;
+  }
+
+}
+
+
+/* MOBILE DEVICES */
+@media (max-width: 768px) {
+
+  header {
+    height: auto;
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .text3 {
+    font-size: 22px;
+  }
+
+  .text-block {
+    height: auto;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .text-block p,
+  .p {
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 16px;
+  }
+
+  .image,
+  .aa,
+  .app,
+  .go,
+  .img {
+    height: auto;
+  }
+
+  .text-overlay {
+    font-size: 20px;
+    padding: 0 15px;
+  }
+
+  .mon {
+    padding-top: 100px;
+    font-size: 22px;
+  }
+
+  .footer {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .foot {
+    padding: 40px 20px;
+  }
+
+}
+
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+
+  .text-overlay {
+    font-size: 16px;
+  }
+
+  .download-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .bottom-links {
+    flex-direction: column;
+  }
+
+}
